@@ -34,4 +34,4 @@ Flux dev + a custom LoRA · ComfyUI (local GPU or rented H100) · SeedVR2 for up
 
 Work in progress. The code is private — available on request.
 
-By **Julien Discrit**, visual artist.
+By **Julien Discrit**, visual artist, AI specialist, co-founder of generative studio DREMM
